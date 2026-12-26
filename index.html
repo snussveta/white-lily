@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#030407" />
+  <title>Для тебя 🤍</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div id="stage"></div>
+  <div class="vignette"></div>
+  <main id="intro" class="overlay">
+    <div class="eyebrow">ОДИН МАЛЕНЬКИЙ МОМЕНТ</div>
+    <h1>Для тебя <span>♡</span></h1>
+    <p>Нажми и посмотри до самого конца</p>
+    <button id="start">Открыть</button>
+    <div class="hint">лучше в наушниках</div>
+  </main>
+  <div id="ending" class="ending">
+    <div class="end-title">И пусть это мгновение останется с тобой 🤍</div>
+  </div>
+  <audio id="song" src="/song.mp3" preload="auto"></audio>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
